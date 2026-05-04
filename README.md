@@ -31,7 +31,7 @@
 - 两侧通过 `WINDOWS_WECHAT_API_URL` 连接。
 
 ## 安装使用
-- 本软件安装使用非常简单，拿windows一体包作为例子`packages/wechat-bot-all-in-one-windows-native`，
+- 本软件安装使用非常简单，拿windows一体包作为例子`packages/wechat-bot-all-in-one-windows-native.zip`，
 - 只需要解压一体包，然后双击安装脚本 `Install-All-In-One.bat`安装项目依赖`即完成安装，
 - 然后双击一体运行脚本 `Start-All-In-One.bat`启动软件就可以使用了。
 
